@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bitácora de Marketing Digital · Lihué Caraballo</title>
+    <meta name="claude:search" content="Bitácora de aprendizaje de Marketing Digital de Diseño Gráfico (Da Vinci, 2026) con un recorrido por cinco unidades, evidencia de trabajos prácticos de Waterdog y espacios para reflexiones personales. Estilo neobrutalista colorido.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --bg:#FFF3DC;
+        --ink:#111;
+        --card:#fff;
+        --sh:6px 6px 0 var(--ink);
+      }
+
+      * {
+        box-sizing:border-box;
+      }
+
+      html {
+        scroll-behavior:smooth;
+        scroll-padding-top:70px;
+      }
+
+      body {
+        margin:0;
+        background:var(--bg);
+        color:var(--ink);
+        font:17px/1.6 "Space Grotesk",system-ui,sans-serif;
+        background-image:radial-gradient(#11111122 1.3px,transparent 1.3px);
+        background-size:22px 22px;
+      }
+
+      h1,h2,h3,.num {
+        font-family:"Archivo Black","Arial Black",sans-serif;
+        font-weight:400;
+        line-height:1.05;
+        margin:0;
+      }
+
+      nav {
+        position:sticky;
+        top:0;
+        z-index:9;
+        display:flex;
+        gap:8px;
+        flex-wrap:wrap;
+        justify-content:center;
+        padding:10px;
+        background:var(--bg);
+        border-bottom:3px solid var(--ink);
+      }
+
+      nav a {
+        color:var(--ink);
+        text-decoration:none;
+        font-weight:700;
+        border:3px solid var(--ink);
+        border-radius:999px;
+        padding:2px 14px;
+        background:#fff;
+        box-shadow:3px 3px 0 var(--ink);
+        transition:.1s;
+      }
+
+      nav a:hover {
+        transform:translate(2px,2px);
+        box-shadow:1px 1px 0 var(--ink);
+        background:#FFD23F;
+      }
+
+      main {
+        max-width:1080px;
+        margin:0 auto;
+        padding:28px 18px 60px;
+      }
+
+      .cover {
+        border:4px solid var(--ink);
+        border-radius:28px;
+        background:#FF8FB1;
+        box-shadow:10px 10px 0 var(--ink);
+        padding:clamp(22px,5vw,52px);
+        position:relative;
+        overflow:hidden;
+      }
+
+      .cover .kick {
+        display:inline-block;
+        background:#FFD23F;
+        border:3px solid var(--ink);
+        border-radius:999px;
+        padding:2px 14px;
+        font-weight:700;
+        transform:rotate(-2deg);
+      }
+
+      .cover h1 {
+        font-size:clamp(40px,9vw,96px);
+        margin:18px 0 6px;
+        text-transform:uppercase;
+      }
+
+      .cover .mat {
+        font-size:clamp(20px,3vw,30px);
+        font-weight:700;
+        margin:0 0 22px;
+      }
+
+      .datos {
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+        gap:12px;
+      }
+
+      .datos div {
+        background:#fff;
+        border:3px solid var(--ink);
+        border-radius:14px;
+        padding:8px 14px;
+        box-shadow:4px 4px 0 var(--ink);
+      }
+
+      .datos small {
+        display:block;
+        font-size:12px;
+        text-transform:uppercase;
+        letter-spacing:.08em;
+        opacity:.7;
+      }
+
+      .datos b {
+        font-size:18px;
+      }
+
+      .star {
+        position:absolute;
+        right:-20px;
+        top:-20px;
+        width:130px;
+        height:130px;
+        background:#2EC4A6;
+        border:4px solid var(--ink);
+        border-radius:50%;
+        display:grid;
+        place-items:center;
+        font:700 15px "Space Grotesk";
+        text-align:center;
+        transform:rotate(12deg);
+      }
+
+      section {
+        margin-top:56px;
+      }
+
+      .bloque {
+        border:4px solid var(--ink);
+        border-radius:24px;
+        background:#fff;
+        box-shadow:var(--sh);
+        padding:24px;
+      }
+
+      .unit>header {
+        display:flex;
+        gap:18px;
+        align-items:center;
+        background:var(--c);
+        border:4px solid var(--ink);
+        border-radius:22px;
+        box-shadow:var(--sh);
+        padding:18px 24px;
+        margin-bottom:24px;
+      }
+
+      .num {
+        font-size:clamp(44px,8vw,80px);
+        -webkit-text-stroke:2px var(--ink);
+        color:#fff;
+      }
+
+      .unit h2 {
+        font-size:clamp(26px,5vw,44px);
+      }
+
+      .sub {
+        margin:0 0 4px;
+        font-weight:700;
+        text-transform:uppercase;
+        letter-spacing:.06em;
+        font-size:13px;
+      }
+
+      .grid {
+        display:grid;
+        gap:24px;
+      }
+
+      .card {
+        background:var(--card);
+        border:4px solid var(--ink);
+        border-radius:22px;
+        box-shadow:var(--sh);
+        padding:22px;
+        position:relative;
+      }
+
+      .tag {
+        position:absolute;
+        top:-16px;
+        left:18px;
+        background:var(--c);
+        border:3px solid var(--ink);
+        border-radius:999px;
+        padding:0 14px;
+        font-weight:700;
+      }
+
+      .card h3 {
+        font-size:26px;
+        margin:8px 0 10px;
+      }
+
+      .chips {
+        display:flex;
+        flex-wrap:wrap;
+        gap:8px;
+        margin:12px 0;
+      }
+
+      .chips span {
+        border:2.5px solid var(--ink);
+        border-radius:999px;
+        padding:0 12px;
+        font-size:14px;
+        font-weight:700;
+        background:var(--c);
+      }
+
+      .evid {
+        background:var(--bg);
+        border:3px dashed var(--ink);
+        border-radius:16px;
+        padding:14px;
+        margin:14px 0;
+      }
+
+      .evid h4 {
+        margin:0 0 8px;
+        font-size:16px;
+        text-transform:uppercase;
+        letter-spacing:.04em;
+      }
+
+      figure {
+        margin:14px 0;
+      }
+
+      figure img {
+        width:100%;
+        height:auto;
+        border:3px solid var(--ink);
+        border-radius:12px;
+        box-shadow:4px 4px 0 var(--ink);
+        background:#fff;
+      }
+
+      figcaption {
+        font-size:14px;
+        margin-top:8px;
+        font-weight:500;
+      }
+
+      .prof {
+        background:#FFD23F;
+        border:3px solid var(--ink);
+        border-radius:12px;
+        padding:8px 12px;
+        font-size:15px;
+        margin:10px 0;
+      }
+
+      .mio {
+        margin-top:16px;
+        border:3px solid var(--ink);
+        border-radius:16px;
+        background:#E9F6FF;
+        padding:12px 14px;
+      }
+
+      .mio.big {
+        margin-top:24px;
+        background:#fff;
+        border-width:4px;
+        box-shadow:var(--sh);
+      }
+
+      .q {
+        margin:6px 0 8px;
+        font-style:italic;
+      }
+
+      .w {
+        min-height:120px;
+        border:2.5px dashed var(--ink);
+        border-radius:10px;
+        padding:10px;
+        background:repeating-linear-gradient(transparent 0 31px,#11111122 31px 32px);
+        line-height:32px;
+        white-space:pre-wrap;
+      }
+
+      .mio.big .w {
+        min-height:170px;
+      }
+
+      .w:empty::before {
+        content:"Escribí acá tu experiencia…";
+        opacity:.4;
+      }
+
+      .reflex h2,.intro h2 {
+        font-size:clamp(28px,5vw,48px);
+        margin-bottom:12px;
+      }
+
+      .intro {
+        background:#B8E8FF;
+      }
+
+      .reflex {
+        background:#C8F5C0;
+      }
+
+      footer {
+        text-align:center;
+        padding:24px;
+        font-weight:700;
+        border-top:3px solid var(--ink);
+      }
+
+      @media(max-width:600px) {
+        .unit>header {
+          flex-direction:column;
+          align-items:flex-start;
+        }
+        .star {
+          display:none;
+        }
+      }
+
+    </style>
+  </head>
+  <body>
+    <nav><a href="#inicio">Inicio</a>
+      <a href="#intro">Intro</a>
+      <a href="#u1">U1</a>
+      <a href="#u2">U2</a>
+      <a href="#u3">U3</a>
+      <a href="#u4">U4</a>
+      <a href="#u5">U5</a>
+      <a href="#reflexion">Cierre</a></nav>
+    <main>
+      <section id="inicio" class="cover" style="margin-top:0">
+        <div class="star">Examen final<br>2026</div>
+        <span class="kick">Diseño Gráfico · Examen final</span>
+        <h1>Bitácora de<br>Marketing Digital</h1>
+        <p class="mat">Materia: Marketing Digital</p>
+        <div class="datos">
+          <div>
+            <small>Carrera</small>
+            <b>Diseño Gráfico</b></div>
+          <div>
+            <small>Comisión</small>
+            <b>DGN5AV</b></div>
+          <div>
+            <small>Docente</small>
+            <b>Brenda Larreta</b></div>
+          <div>
+            <small>Cuatrimestre</small>
+            <b>Segundo cuatrimestre · 2026</b></div>
+          <div>
+            <small>Alumno</small>
+            <b>Lihué Caraballo</b></div>
+          <div>
+            <small>Instancia</small>
+            <b>Examen final</b></div>
+        </div>
+      </section>
+      <section id="intro" class="bloque intro">
+        <h2>Introducción</h2>
+        <p>Quién soy y qué esperaba de la materia, antes de arrancar.</p>
+        <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+        <div class="mio">
+          <div class="w">Yo pensaba que el marketing digital era literal marketing pero en redes sociales. No sabía que en realidad era un mundo más grande que eso.
+En el secundario había hecho un curso de marketing en el programa de Potrero Digital, aunque no pude seguirle mucho el hilo por inconvenientes personales durante la pandemia.
+De todas formas, me sentía interesado en el tema y siempre creí que lo usaría como complemento a lo que sea que quisiera dedicarme, pero no me veía trabajando como marketer.
+No tenía expectativas de la materia, y me sentía "confiado" por conocer algunos términos. Durante la cursada me di cuenta que la subestimé un poco.
+          </div>
+          
+        </div>
+        <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+        <div class="mio">
+          <p class="q">¿Qué creías que era esta materia antes de empezar y qué descubriste que es en
+            realidad?</p>
+          <div class="w">Sabía que marketing digital estaba ligado a métricas e información para procesar. Pero pensaba que no era tan complejo a todo lo aprendido en clases.
+Pensé que Marketing digital era saber lo que estaba de moda y replicarlo pero con tu marca y no morir en el intento (teniendo creatividad)
+          </div>
+        </div>
+      </section>
+      <!-- ############ UNIDAD 1: Fundamentos de marketing ############ -->
+      <section id="u1" class="unit" style="--c:#FFD23F">
+        <header>
+          <span class="num">01</span>
+          <div>
+            <p class="sub">Unidad 1 · Clases 1 a 3</p>
+            <h2>Fundamentos de marketing</h2>
+          </div>
+        </header>
+        <div class="grid">
+          <!-- ===== CLASE 1: Qué es el marketing ===== -->
+          <article class="card">
+            <div class="tag">Clase 1</div>
+            <h3>Qué es el marketing</h3>
+            <p>Marketing es el proceso por el que una empresa <b>crea valor</b> para el cliente y
+              construye relaciones estrechas para recibir valor a cambio (Kotler y Armstrong, 2012).
+              No crea necesidades: trabaja sobre el <b>deseo</b>, que es la forma que la cultura y la
+              personalidad le dan a la necesidad. El deseo se convierte en <b>demanda</b> cuando hay
+              poder adquisitivo y voluntad de compra. El valor sale de comparar beneficios
+              (funcionales, emocionales, económicos) con costos (tangibles, intangibles,
+              psicológicos). Las orientaciones evolucionaron de producción, producto y ventas hacia
+              marketing y marketing social, con el quiebre de Levitt en 1960.</p>
+            <div class="chips">
+              <span>necesidad</span>
+              <span>deseo</span>
+              <span>demanda</span>
+              <span>valor</span>
+              <span>5 orientaciones</span>
+              <span>marketing social</span>
+            </div>
+            <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+            <div class="mio">
+              <div class="w">Es un claro ejemplo de los chocolates o los dulces en general. Todos los comerciales exageran los sabores e ingredientes con el fin de generarte el deseo que mencionamos. Al igual que las hamburguesas, comidas rápidas, perfumes, etc.
+Muchas veces ese deseo te ciega con respecto al verdadero costo del producto y te hace creer que el costo está para el valor que uno mismo le da.
+              </div>
+            </div>
+          </article>
+          <!-- ===== CLASE 2: Mercado y segmentación ===== -->
+          <article class="card">
+            <div class="tag">Clase 2</div>
+            <h3>Mercado y segmentación</h3>
+            <p>El mercado son los compradores reales y potenciales de un producto. Como no se puede
+              atender a todos, se sigue un proceso de tres pasos: <b>segmentación</b> (agrupar con
+              criterios geográficos, demográficos, psicográficos y conductuales), <b>target</b>
+              (elegir a quién atender: masiva, concentrada, diferenciada o personalizada) y
+              <b>posicionamiento</b> (ocupar un lugar claro en la mente del target). Para conocer al
+              cliente usamos el <b>buyer persona</b> y el <b>mapa de empatía</b>, y con eso formulamos
+              la <b>propuesta de valor</b>.</p>
+            <div class="chips">
+              <span>segmentación</span>
+              <span>target</span>
+              <span>posicionamiento</span>
+              <span>buyer persona</span>
+              <span>mapa de empatía</span>
+              <span>propuesta de valor</span>
+            </div>
+            <div class="evid">
+              <h4>Evidencia: mi TP1 con Waterdog</h4>
+              <figure>
+                <img src="img/tp1-segmentacion.jpg" alt="Segmentación de mercado de la caña Nagara (TP1)" loading="lazy">
+                <figcaption>Segmentación de mercado de la caña Nagara (TP1)</figcaption>
+              </figure>
+              <figure>
+                <img src="img/tp1-buyer-persona.jpg" alt="Buyer persona: Martín Figueroa (TP1)" loading="lazy">
+                <figcaption>Buyer persona: Martín Figueroa (TP1)</figcaption>
+              </figure>
+              <figure>
+                <img src="img/tp1-mapa-empatia.jpg" alt="Mapa de empatía de Martín (TP1)" loading="lazy">
+                <figcaption>Mapa de empatía de Martín (TP1)</figcaption>
+              </figure>
+              <p class="prof"><b>📝 Devolución de la profe:</b> la estrategia de target no es por
+                producto: es cómo la marca atiende a distintos segmentos. Si Waterdog atiende pesca y
+                trekking, la estrategia es diferenciada, no concentrada.</p>
+              <p class="prof"><b>📝 Devolución de la profe:</b> en la variable conductual faltó
+                considerar ocasión, beneficio buscado y lealtad.</p>
+              <p class="prof"><b>📝 Devolución de la profe:</b> sobre buyer persona y mapa de
+                empatía: “Muy buen trabajo”.</p>
+            </div>
+            <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+            <div class="mio">
+
+              <div class="w">Al principio, todos estos conceptos me parecían idénticos unos con otros. Me costó poder diferenciar los términos y sus definiciones.
+Por ejemplo, la estrategia de target fue algo que hasta no recibir la correción no había comprendido. Como mencioné, suponía que la estrategia no englobaba la marca como tal, sino mas bien, una campaña en especifíco.
+Estas correcciones nos dejó en claro estos términos para ya realizar el TP2 junto con el grupo.
+              </div>
+            </div>
+          </article>
+          <!-- ===== CLASE 3: Planificación de marketing y marca ===== -->
+          <article class="card">
+            <div class="tag">Clase 3</div>
+            <h3>Planificación de marketing y marca</h3>
+            <p>La planificación organizacional se apoya en <b>visión, misión y valores</b> (largo
+              plazo). El marketing operativo trabaja en el corto y mediano plazo con el <b>mix de
+              marketing</b>: las <b>4 P</b> (Producto, Precio, Plaza y Promoción), que también se
+              pueden pensar desde el cliente como las <b>4 C</b> (Consumidor, Costo, Conveniencia y
+              Comunicación). La <b>marca</b> se trabaja a largo plazo: tiene componentes semántico,
+              visual y audiovisual, cumple funciones de identificación, estructuración y garantía, y
+              su valor es el poder de atraer la preferencia y la lealtad del consumidor.</p>
+            <div class="chips">
+              <span>visión</span>
+              <span>misión</span>
+              <span>valores</span>
+              <span>4 P</span>
+              <span>4 C</span>
+              <span>marca</span>
+              <span>branding</span>
+            </div>
+            <div class="evid">
+              <h4>Evidencia: mix de marketing y guía de marca de Waterdog</h4>
+              <figure>
+                <img src="img/tp2-guia-de-marca.jpg" alt="One page brand guidelines de Waterdog (TP2)" loading="lazy">
+                <figcaption>One page brand guidelines de Waterdog (TP2)</figcaption>
+              </figure>
+              <p class="prof"><b>📝 Devolución de la profe:</b> el análisis del mix de marketing del
+                TP1 fue “superficial”.</p>
+            </div>
+            <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+            <div class="mio">
+
+              <div class="w">Acá en Pergamino, donde vivo, hay muchas marcas, en ropa la que más usaba era leutthe.
+Luego de etner la clase de Mix de Marketing, me di cuenta de las 4 P al comprar en leutthe:
+<b>Producto:</b> La mayoría de las prendas las compraba en esta marca ya que era la que más ropa traía del estilo que a mi me gusta, en comparación con otras marcas.
+<b>Precio:</b> Estaba dispuesto a pagar lo que sea ya que tenía más valor que el resto.
+<b>Plaza:</b> Si bien, había una sola tienda de Leutthe en todo Pergamino, la ciudad no es tan grande como para tener que generarme un gasto ir hasta alla. También estaba ubicado en el centro de la ciudad, era accesible.
+<b>Promoción:</b> La tienda subía constantemente información a las historias de Instagram y publicaciones de nuevos ingresos o lo más vendido. Cuando algo me gustaba, lo iba a comprar.
+
+Si lo comparo con las 4C, entendí que lo que me importa en realidad es la conveniencia o confianza de que los productos no eran de mala calidad, o en todo caso, podría reclamar en la tienda física.
+También pensaba que elegía las cosas por el precio, pero ahora veo que pesa más el costo psicológico, el pensar que estoy pagando por MÍ gusto y eso lo vale.
+Por último la comunicación, el saber que los empleados estaban ahí para asesorarme en caso de necesitarlo y las promociones constantes en redes sociales.
+              </div>
+            </div>
+          </article>
+        </div>
+        <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+        <div class="mio big">
+          <p class="q">Mi mayor cambio de mirada en esta unidad: ¿qué pensaba que era el marketing
+            antes de empezar y qué descubrí?</p>
+          <div class="w">Al empezar la cursada, suponía que el Marketing era era generarle una "necesidad" a una persona para convertirla en consumidor.
+Hoy en día se que el Marketing digital está mucho más involucrado en las personas e intentan conocer todo sobre ellas para poder brindar una experiencia al futuro consumidor. 
+Otra cosa que destaco y me impresiona, es la cantidad de información que manejan, tanto de las personas como de las aplicaciones y todo el conocimento casi de sociólogo que manejan los profesionales. Admiro
+          </div>
+        </div>
+      </section>
+      <!-- ############ UNIDAD 2: Marketing digital ############ -->
+      <section id="u2" class="unit" style="--c:#4D8DFF">
+        <header>
+          <span class="num">02</span>
+          <div>
+            <p class="sub">Unidad 2 · Clases 4 a 7</p>
+            <h2>Marketing digital</h2>
+          </div>
+        </header>
+        <div class="grid">
+          <!-- ===== CLASE 4: Marketing tradicional vs. digital ===== -->
+          <article class="card">
+            <div class="tag">Clase 4</div>
+            <h3>Marketing tradicional vs. digital</h3>
+            <p>El marketing digital no reemplaza al tradicional: lo complementa. Cambia la
+              comunicación (de <b>unidireccional a bidireccional</b>), quién genera contenido (aparece
+              el <b>prosumidor</b>), cómo se valida una marca (compromiso, transparencia e
+              integridad), el plazo estratégico (12 meses), el criterio de segmentación (variables
+              psicográficas) y el mensaje (de interrumpir a conversar). Todo nace con la Web 2.0 (Tim
+              O’Reilly, 2004). La metáfora de la clase: el bowling, donde la marca lanza un mensaje,
+              frente al pinball, donde lanza contenido de valor y los usuarios lo hacen rebotar.</p>
+            <div class="chips">
+              <span>bidireccionalidad</span>
+              <span>prosumidor</span>
+              <span>viralización</span>
+              <span>conversación</span>
+            </div>
+            <div class="evid">
+              <h4>Evidencia: bidireccionalidad en Waterdog (TP1)</h4>
+              <figure>
+                <img src="img/tp1-bidireccionalidad-mail.jpg" alt="Intentamos contactar a la marca por mail y no hubo respuesta" loading="lazy">
+                <figcaption>Intentamos contactar a la marca por mail y no hubo
+                  respuesta</figcaption>
+              </figure>
+              <figure>
+                <img src="img/tp1-bidireccionalidad-redes.jpg" alt="Análisis de la interacción de Waterdog en redes" loading="lazy">
+                <figcaption>Análisis de la interacción de Waterdog en redes</figcaption>
+              </figure>
+              <p class="prof"><b>📝 Devolución de la profe:</b> “Buena observación” sobre lo difícil
+                que es encontrar el contacto en la web, y que no queda claro si hace marketing digital
+                o tradicional en medios digitales.</p>
+            </div>
+            <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+            <div class="mio">
+
+              <div class="w">Desde mi experiencia, nunca me pasó que una marca deje de responderme. Pero si me ha pasado que su atención postventa era pésima. Me respondían una vez al día y era una tienda de CABA, no podía viajar hasta alla.
+Luego de mucho intentar y llamar, pudieron resolver mi problema, pero me daba bronca que suban historias sobre sus clientes felices, pero no atendían mi queja.
+          
+              </div>
+            </div>
+          </article>
+          <!-- ===== CLASE 5: Ecosistema digital ===== -->
+          <article class="card">
+            <div class="tag">Clase 5</div>
+            <h3>Ecosistema digital</h3>
+            <p>Es el conjunto de tácticas digitales que acompañan al usuario antes, durante y
+              después de la compra. Sus activos son el <b>sitio web</b>, las <b>redes sociales</b>, la
+              <b>mensajería uno a uno</b> y los <b>buscadores</b>, con la <b>analítica web</b> como
+              base para medir. Hay distintos tipos de sitio (institucional, one page, landing, tienda
+              virtual, blog, e-learning). El posicionamiento en buscadores puede ser orgánico o pago.
+              En la mensajería uno a uno aparece el email marketing, que para envíos masivos necesita
+              una plataforma específica. Para el usuario, todos los activos funcionan como una
+              unidad.</p>
+            <div class="chips">
+              <span>activos digitales</span>
+              <span>sitio web</span>
+              <span>redes sociales</span>
+              <span>mensajería</span>
+              <span>buscadores</span>
+              <span>analítica</span>
+            </div>
+            <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+            <div class="mio">
+
+              <div class="w">Al momento de esta clase, mi familia estaba pensando empezar un negocio de venta de remeras (spoiler, no se realizó). Por lo que decidí empezar con las redes sociales del ecosistema digital.
+Las redes sociales para mí, es la manera más rápida que todos te conozcan, aunque considero que el sitio web ya debería estar creado antes de lanzar la página en Instagram, así ya está el enlace directo con el sitio web. Aunque al principio (depende de tu target) no es necesario crear un sitio web, ya que saben que sos una marca nueva.
+              </div>
+            </div>
+          </article>
+          <!-- ===== CLASE 6: Embudo de marketing y objetivos ===== -->
+          <article class="card">
+            <div class="tag">Clase 6</div>
+            <h3>Embudo de marketing y objetivos</h3>
+            <p>El <b>embudo de conversión</b> describe el recorrido del usuario desde que no conoce
+              la marca hasta que convierte, en tres etapas: TOFU, MOFU y BOFU. Como el marketing no
+              termina en la venta, el <b>embudo de marketing</b> suma la <b>fidelización</b> y queda
+              en cinco etapas: descubrimiento, consideración, decisión, conversión y fidelización. Y
+              la conversión no siempre es una venta: es que el usuario haga lo que la marca busca.
+              Según la etapa, una campaña puede buscar <b>visibilidad</b> (awareness),
+              <b>conversión</b> (con un CTA y resultados medibles) o <b>fidelización</b>
+              (loyalty).</p>
+            <div class="chips">
+              <span>embudo de conversión</span>
+              <span>embudo de marketing</span>
+              <span>TOFU · MOFU · BOFU</span>
+              <span>awareness</span>
+              <span>conversión</span>
+              <span>CTA</span>
+              <span>fidelización</span>
+            </div>
+            <p class="prof"><b>⭐ Concepto clave:</b> el embudo ordena todo el diseño de una campaña
+              digital.</p>
+
+          </article>
+          <!-- ===== CLASE 7: Diseño de una campaña digital ===== -->
+          <article class="card">
+            <div class="tag">Clase 7</div>
+            <h3>Diseño de una campaña digital</h3>
+            <p>Para diseñar una campaña integral usamos el <b>customer journey</b> y el <b>momento
+              cero de la verdad</b>. Cada paso del mapa indica el activo digital, el mensaje o
+              contenido y el CTA, para que el usuario siempre sepa cuál es el siguiente paso. El mapa
+              se relaciona etapa por etapa con el embudo, y la campaña puede ser de un solo activo
+              (con todas las etapas ahí adentro) o <b>integral</b>, recorriendo todos los activos.</p>
+            <div class="chips">
+              <span>customer journey</span>
+              <span>embudo</span>
+              <span>momento cero</span>
+              <span>activo digital</span>
+              <span>mensaje</span>
+              <span>CTA</span>
+              <span>campaña integral</span>
+            </div>
+            <div class="evid">
+              <h4>Evidencia: campaña de ZOT para Waterdog (TP2)</h4>
+              <p>Campaña de visibilidad para dar a conocer la primera sucursal de Waterdog en Mar
+                del Plata, dirigida a Martín Figueroa. Usa tres activos: redes sociales, sitio web y
+                mensajería uno a uno.</p>
+              <figure>
+                <img src="img/tp2-mapa-recorrido.jpg" alt="Mapa de recorrido del usuario de la campaña (TP2)" loading="lazy">
+                <figcaption>Mapa de recorrido del usuario de la campaña (TP2)</figcaption>
+              </figure>
+              <p class="prof"><b>📝 Devolución de la profe:</b> el mailing y el evento podrían ser
+                algo más divertido, con un QR o un código sorpresa.</p>
+            </div>
+            <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+            <div class="mio">
+
+              <div class="w">Esta parte nos pareció una de las mas sencillas de pensar como Martin. Nos pusimos en los zapatos de él e imaginamos una situación completa. Nos pareció super entretenido.
+Se nos complicó al momento de pensar en el paso intermedio entre la conversión y la fidelización. Como pasabamos de una escena a la otra. Pero pudimos resolver.
+También que llenamos de preguntas y de presentaciones a la profesora en todas las clases y sin su guía, ibamos a estar perdidos hasta el día de hoy jaja.
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ############ UNIDAD 3: Social media marketing ############ -->
+      <section id="u3" class="unit" style="--c:#FF5A5F">
+        <header>
+          <span class="num">03</span>
+          <div>
+            <p class="sub">Unidad 3 · Clases 8 a 10</p>
+            <h2>Social media marketing</h2>
+          </div>
+        </header>
+        <div class="grid">
+          <!-- ===== CLASE 8: Marketing de contenidos ===== -->
+          <article class="card">
+            <div class="tag">Clase 8</div>
+            <h3>Marketing de contenidos</h3>
+            <p>Crea y distribuye contenido de valor de forma constante y a largo plazo; su objetivo
+              no es vender, sino ganar reconocimiento y fidelización. Se apoya en cuatro pilares:
+              <b>temas</b> (¿de qué?), <b>distribución</b> (¿dónde?), <b>buyer persona</b> (¿para
+              quién?) y <b>formato</b> (¿cómo?). Todo contenido pasa por un <b>filtro de valor</b>:
+              ¿es entretenido, informativo, inspiracional, interactivo, útil o novedoso? Se clasifica
+              en perdurable o coyuntural y se planifica con calendarios y KPI. Los <b>territorios de
+              marca</b> (las áreas con las que queremos que nos asocien) ayudan a no perder el foco,
+              pero no los desarrollamos. También vimos los canales de publicación.</p>
+            <div class="chips">
+              <span>4 pilares</span>
+              <span>filtro de valor</span>
+              <span>matriz de contenido</span>
+              <span>perdurable / coyuntural</span>
+              <span>calendario editorial</span>
+              <span>KPI</span>
+            </div>
+            <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+            <div class="mio">
+
+              <div class="w">Al empezar con esta parte de la unidad, cada publicidad que me aparecía en redes sociales, las analizaba. Entre ellas estaba una que me cansó que es la de safe razor. Yo considero que hacían bien su trabajo. 
+Sin embargo, su publicidad era excesiva (pero eso es otra cosa). En la matriz de contenidos, ellos hacían publicidades entretenidos y educativos. Se diferenciaba bien y eso estaba bien, ya que era una marca emergente. Si no hubiesen abusado de la publicidad, por ahí les hubiese comprado.
+              </div>
+            </div>
+          </article>
+          <!-- ===== CLASE 9: Social media marketing ===== -->
+          <article class="card">
+            <div class="tag">Clase 9</div>
+            <h3>Social media marketing</h3>
+            <p>Su objetivo es generar <b>interacción</b> con la audiencia y construir la imagen de
+              marca. Las redes se clasifican en verticales u horizontales y por el tipo de relación
+              que buscan los usuarios. La marca solo debe estar donde pueda entregar valor. Lo viral
+              no se fabrica: es consecuencia de un mensaje pertinente. El <b>video marketing</b> es
+              una estrategia en sí misma. En mis apuntes: el contenido entrega el valor, y las redes
+              son la conversación que hace que la marca siga invitada.</p>
+            <div class="chips">
+              <span>interacción</span>
+              <span>redes verticales / horizontales</span>
+              <span>viralidad</span>
+              <span>video marketing</span>
+            </div>
+            <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+            <div class="mio">
+              <p class="q">Marketing de contenidos y social media marketing no son lo mismo:
+              <div class="w">Social media marketing y marketing de contenidos fue algo que no pude entender a la primera tampoco.
+Ahora sé que el Marketing de Contenidos son las piezas útiles, educativas o entretenidas de la marca, mientras que el Social Media Marketing se basa en la interacción y conexión de la marca con el público para poder expandirse o dar a conocer aquella pieza útil del Marketing de contenidos
+              </div>
+            </div>
+          </article>
+          <!-- ===== CLASE 10: Social media en la práctica ===== -->
+          <article class="card">
+            <div class="tag">Clase 10</div>
+            <h3>Social media en la práctica</h3>
+            <p>Conocimos los perfiles profesionales (<b>Social Media Manager, Community Manager y
+              Content Creator</b>) y herramientas de planificación y gestión como Hootsuite, Buffer y
+              Metricool. También se distingue al Content Manager, y el calendario de social media
+              ordena la publicación en la práctica.</p>
+            <div class="chips">
+              <span>Social Media Manager</span>
+              <span>Community Manager</span>
+              <span>Content Creator</span>
+              <span>Hootsuite · Buffer · Metricool</span>
+            </div>
+            <div class="evid">
+              <h4>Evidencia: contenidos de ZOT (TP2)</h4>
+              <p>Combinamos entretenimiento (historias interactivas con pistas para adivinar la
+                ciudad, sorteos) y educación (carrusel con los datos de la inauguración y el post “Que
+                El Niño no te impida salir a pescar”). Perfil de la agencia:
+                <a href="https://www.instagram.com/zot.agencia/" target="_blank" rel="noopener">@zot.agencia</a></p>
+              <figure>
+                <img src="img/tp2-calendario.jpg" alt="Calendario de contenidos de la campaña, del 2/11 al 16/11" loading="lazy">
+                <figcaption>Calendario de contenidos de la campaña, del 2/11 al 16/11</figcaption>
+              </figure>
+              <figure>
+                <img src="img/tp2-feed-carrusel.jpg" alt="Feed, carrusel y publicación" loading="lazy">
+                <figcaption>Feed, carrusel y publicación</figcaption>
+              </figure>
+              <figure>
+                <img src="img/tp2-piezas-historias.jpg" alt="Piezas gráficas e historias interactivas" loading="lazy">
+                <figcaption>Piezas gráficas e historias interactivas</figcaption>
+              </figure>
+              <p class="prof"><b>📝 Devolución de la profe:</b> podría haberse hecho mucho más
+                contenido de fidelización.</p>
+            </div>
+          </article>
+        </div>
+        <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+        <div class="mio big">
+
+          <div class="w">Como tal, el trabajo estuvo entretenido, nos hicimos un poco la peli de agencia con la creación de contenidos, el calendario y la información del copy. Lo que más costó fue pensar sobre qué hacer el contenido coyuntural y cómo hacerlo.
+Por otro lado, hicimos que nuestra agencia compañera comente las publicaciones así poder responderle en ese mismo comentario y poder generar bidireccionalidad. El trabajo en general fue entretenido para todos.
+          </div>
+        </div>
+      </section>
+      <!-- ############ UNIDAD 4: Redes sociales destacadas ############ -->
+      <section id="u4" class="unit" style="--c:#2EC4A6">
+        <header>
+          <span class="num">04</span>
+          <div>
+            <p class="sub">Unidad 4 · Clases 11 a 13</p>
+            <h2>Redes sociales destacadas</h2>
+          </div>
+        </header>
+        <div class="grid">
+          <!-- ===== CLASE 11: Meta: Facebook e Instagram ===== -->
+          <article class="card">
+            <div class="tag">Clase 11</div>
+            <h3>Meta: Facebook e Instagram</h3>
+            <p>El mundo Meta incluye Facebook, Instagram, Messenger y WhatsApp Business.
+              Distinguimos perfil personal de perfil de marca (cuenta creador, cuenta empresa,
+              páginas) y las diferencias entre Facebook e Instagram. Meta Business Suite permite
+              publicar un mismo posteo en ambas a la vez, pero <b>no conviene publicar lo mismo</b>:
+              los algoritmos priorizan cosas distintas; la audiencia de Facebook es más amplia y mayor
+              (35+), mientras que en Instagram predominan los menores de 35; y las expectativas
+              cambian: en Facebook se busca información y comunidad (etapa de fidelización) y en
+              Instagram entretenimiento y calidad estética (descubrimiento y fidelización). Tip de
+              clase: los links van solo en la bio y en las historias.</p>
+            <div class="chips">
+              <span>Meta Business Suite</span>
+              <span>cuenta creador</span>
+              <span>cuenta empresa</span>
+              <span>WhatsApp Business</span>
+            </div>
+            <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+            <div class="mio">
+              <p class="q">¿Cómo uso Instagram o Facebook ?</p>
+              <div class="w">Desde hace años pensaba que facebook ya es una red social para adultos más que jovenes, por el tipo de contenido que se publicaba. Pero el contenido que hay es porque los usuarios que crean esos contenidos ya son personas adultas.
+Además, Instagram hace años empezó a tener más popularidad entre los jovenes y de esa manera se fueron mudando. Ahora sucede que muchos adultos también están yendo a Instagram.
+Facebook quedó para el uso de Marketplace en mi ciudad y ver noticias (aunque ahora también publican en instagram) Si querés saber sobre una persona en específico, tenés que revisar su perfil de Instagram (lo que antes pasaba con facebook)
+              </div>
+            </div>
+          </article>
+          <!-- ===== CLASE 12: Pinterest ===== -->
+          <article class="card">
+            <div class="tag">Clase 12</div>
+            <h3>Pinterest</h3>
+            <p>Aunque se la llama red social, es un <b>motor de búsqueda visual</b> donde las marcas
+              muestran productos o información de valor. La estética de las imágenes es central, y es
+              una red donde un diseñador puede lucirse.</p>
+            <div class="chips">
+              <span>búsqueda visual</span>
+              <span>algoritmo</span>
+              <span>estrategia creativa</span>
+            </div>
+            <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+            <div class="mio">
+              <div class="w">Me sorprendió completamente que se trate de un buscador en vez de una red, aunque tiene todo el sentido. También veía links en general en los pines, pero no les daba importancia.
+Ahora puedo decir lo valioso e importante que es Pinterest para una marca como canal de distribución.
+              </div>
+            </div>
+          </article>
+          <!-- ===== CLASE 13: LinkedIn: B2B y marca personal ===== -->
+          <article class="card">
+            <div class="tag">Clase 13</div>
+            <h3>LinkedIn: B2B y marca personal</h3>
+            <p>Acá el diseñador pasa de entregar valor a las marcas a ser <b>marca en sí</b>: tipos
+              de cuenta (usuario, freelance, empresa y página) y pasos para optimizar el perfil en
+              base a la estrategia de marca personal. Recomendación de la cursada: especializarse en
+              una red en lugar de intentar abarcarlas todas.</p>
+            <div class="chips">
+              <span>marca personal</span>
+              <span>B2B</span>
+              <span>perfil optimizado</span>
+            </div>
+            <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+            <div class="mio">
+
+              <div class="w">Como diseñador creando una marca personal, yo diría de ocupar un poco de cada red social para tener contenido y luego publicitar en las demás. Cómo habíamos hablado de canal de publicación y distribución: Llenaría mi perfil de behance para luego poder poner el link de mi perfil en las demás redes sociales.
+De todas formas, usaría mucho Instagram, Linkedin, Behance, Tiktok y Pinterest. Considero que todas se complementan y generan un "ecosistema" de redes sociales. 
+Y si tuviera que especializarme en una sola red social, diría Tiktok, para subir clips de trabajos, consejos, etc y promocionar mi página en Behance, por ej.
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- ############ UNIDAD 5: Sitio web, buscadores y analítica web ############ -->
+      <section id="u5" class="unit" style="--c:#A66BFF">
+        <header>
+          <span class="num">05</span>
+          <div>
+            <p class="sub">Unidad 5 · Clases 14 y 15</p>
+            <h2>Sitio web, buscadores y analítica web</h2>
+          </div>
+        </header>
+        <div class="grid">
+          <!-- ===== CLASE 14: El sitio web y el blog ===== -->
+          <article class="card">
+            <div class="tag">Clase 14</div>
+            <h3>El sitio web y el blog</h3>
+            <p>Tipos de sitio: institucional, one page, landing, tienda virtual, blog y e-learning.
+              El <b>blog</b> se distingue por sus componentes: el feed, las entradas, las categorías
+              (temas) y las etiquetas (términos específicos), la fecha y el autor, y los comentarios.
+              Puede ser personal, temático/profesional o corporativo. En marketing digital posiciona a
+              la marca como experta, ayuda a aparecer en Google, fomenta la comunicación
+              bidireccional, da información sobre los usuarios y se conecta con la estrategia de
+              contenidos.</p>
+            <div class="chips">
+              <span>sitio web</span>
+              <span>blog</span>
+              <span>feed y entradas</span>
+              <span>categorías y etiquetas</span>
+              <span>tipos de blog</span>
+              <span>estrategia de contenidos</span>
+            </div>
+            <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+            <div class="mio">
+
+              <div class="w">Para algún proyecto personal yo tendria una one page. No tengo nada más que mostrar más que mis proyectos, tipo portfolio.
+Además, se sobre entiende que se usa un tipo de sitio web dependiendo el fin que la marca necesite o el punto de la campaña en la que se encuentre
+              </div>
+            </div>
+          </article>
+          <!-- ===== CLASE 15: Analítica web, SEO y SEM ===== -->
+          <article class="card">
+            <div class="tag">Clase 15</div>
+            <h3>Analítica web, SEO y SEM</h3>
+            <p>La <b>analítica web</b> recopila datos sobre las acciones de los usuarios para
+              detectar fallas y optimizar campañas y estrategias, y se ordena en un <b>plan de
+              métricas</b> alineado con los objetivos. Cada activo tiene sus <b>KPI</b>: en el sitio
+              web, por ejemplo, la cantidad de visitas, la duración media de la visita y las páginas
+              vistas por visita. En buscadores el objetivo es aparecer en la <b>SERP</b>: trabajan
+              juntos el <b>SEO</b> (orgánico) y el <b>SEM</b> (pago), que comparten KPIs como el
+              tráfico y las impresiones, y el SEM se mide además contra el costo publicitario. Entre
+              las herramientas están Google Analytics, Search Console y las estadísticas de Meta
+              Business Suite.</p>
+            <div class="chips">
+              <span>analítica web</span>
+              <span>plan de métricas</span>
+              <span>KPI</span>
+              <span>SERP</span>
+              <span>SEO</span>
+              <span>SEM</span>
+            </div>
+
+          </article>
+        </div>
+        <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+        <div class="mio big">
+
+          <div class="w">Cada página web no está hecha de X manera solo por estética, todo tiene una función. Está en definir la finalidad de la misma antes de realizar una y luego el tipo de sitio web.
+Esto además es el núcleo de tu marca, ya que va a estar disponible 24/7 para el consumidor o posible consumidor. Debe estar lo más coherente y correcta posible.
+          </div>
+        </div>
+      </section>
+      <section id="reflexion" class="bloque reflex">
+        <h2>Reflexión final</h2>
+        <p>Cómo cambian las herramientas de marketing mi forma de trabajar como diseñador gráfico.</p>
+        <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+        <div class="mio">
+          <p class="q">Qué concepto de la cursada que destaco</p>
+          <div class="w">Hay una frase que la vinculo mucho con la cursada, que no recuerdo si la vimos en clase o no. Pero es:
+"Lo que no se mide, no se puede mejorar" Toda información que se pueda sacar, es información valiosa para poder hacer crecer una marca. Ahora se ve mucho con el tema de los algoritmos de las redes sociales, pero es muy cierto
+          </div>
+        </div>
+        <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+        <div class="mio">
+          <p class="q">No fue todo un camino facil</p>
+          <div class="w">Hay algo en común en todas las etapas de los trabajos realizados. Siempre tengo una frustración antes de comenzar o al momento de leer la consigna. Pero en el momento que voy haciendo las cosas, siento que va fluyendo y de alguna manera se va realizando casi en automático.
+Cuando algo no lo entendía, esperábamos a la clase siguiente para poder consultar nuestra duda en clase. Por suerte, en el grupo pudimos hacer las actividades casi en sinergia y no hubo complicaciones en general. Nos gustaba juntarnos para charlar y hacer el trabajo
+          </div>
+        </div>
+        <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+        <div class="mio">
+          <p class="q">3 conceptos claves de la materia:</p>
+          <div class="w">1- Valor. Al principio pensaba que una marca vendía un producto, y la clase 1 me hizo entender que vende un valor: lo que el cliente percibe al comparar sus beneficios con sus costos. Cuando trabajamos la caña telescópica Nagara de Waterdog, el beneficio funcional era la practicidad y la ligereza, pero el costo intangible, el tiempo y el esfuerzo de llevar equipo pesado a la costa, era justo lo que el producto venía a bajar. Pensar en valor y no en características cambió cómo miro cualquier pieza de diseño.
+2- Segmentación. Sin saber a quién le hablo, no puedo decidir nada: ni el tono, ni los colores, ni el canal. En el TP1 definí un target principal (pescadores principiantes e intermedios que priorizan lo práctico) y uno secundario (familias que hacen de la pesca un plan compartido). Me equivoqué al plantear la estrategia de target. Ahora se que si la marca atiende a públicos distintos, la estrategia es diferenciada y no concentrada. Eso me hizo entender que segmentar no es listar datos, sino elegir a quién atender y por qué.
+3- Embudo de marketing. Para mí, es lo más importante de todos, porque genera un orden en toda la información. En la campaña de la inauguración de la sucursal de Waterdog en Mar del Plata, el embudo me ayudó a ver que el objetivo era visibilidad, pero que cada pieza tenía que llevar al usuario al paso siguiente.
+          </div>
+        </div>
+        <!-- ✍️ ESCRIBÍ TU TEXTO ENTRE LAS ETIQUETAS DE ABAJO (class="w") -->
+        <div class="mio">
+          <p class="q">Y si me preguntaran ¿En qué aspecto sentís que maduraste más como estudiante, y qué te falta
+            reforzar de acá en adelante?</p>
+          <div class="w">Yo diría que siento que de toda la materia me llevo algo más alla que el Marketing digital. No tengo que subestimar las actividades, ni las materias ni a las personas en general. Antes de empezar a prejuzgar, voy a parar y adentrarme en lo que supongo que sé y ver realmente si es fácil o no. Y también en no prejuzgar al otro por si alguien lo resuelve después que yo.
+          </div>
+      </section>
+    </main>
+    <footer>Lihué Caraballo · Marketing Digital · DGN5AV · 2026</footer>
+  </body>
+</html>
